@@ -1,0 +1,41 @@
+Q1: 
+En React (Vite), la structure est basée sur src/ avec App.tsx et le routing est défini dans le code avec react-router-dom. En Next.js, la structure est basée sur app/ avec layout.tsx et page.tsx, et le routing est automatique basé sur les dossiers.
+
+Q2:
+ Un seul fichier (page.tsx) est nécessaire en Next.js pour créer une route, alors qu’en React il faut créer le composant, l’importer et l’ajouter dans les routes.
+
+Q3:
+ En Next.js, l’id est récupéré via params passé en props au composant. Contrairement à React où useParams() est un hook côté client, ici la donnée est fournie côté serveur.
+
+Q5:
+ En React SPA, il fallait plusieurs lignes avec useState, useEffect, fetch et gestion du loading (~15–20 lignes). En Next.js, seulement quelques lignes avec une fonction async et fetch (~3–5 lignes).
+
+Q6:
+ Non, la requête n’apparaît pas dans Network car elle est exécutée côté serveur et le navigateur reçoit directement le HTML avec les données.
+
+Q7:
+ Parce que la page Login utilise useState et des événements (onSubmit, onChange), donc elle doit être exécutée côté client, contrairement au Dashboard qui est un affichage simple côté serveur.
+
+Q8:
+ L’équivalent est useRouter() avec router.push().
+
+Q9:
+ On voit uniquement <div id="root"></div> et un script, sans contenu réel.
+
+Q10:
+ On voit le HTML complet avec les projets déjà affichés.
+
+Q11:
+ On plaçait le Header en dehors des routes dans App.tsx pour qu’il reste persistant.
+
+Q12:
+ Dans app/dashboard/layout.tsx.
+
+Q13:
+ Non, car un Server Component est exécuté côté serveur et ne gère pas les interactions comme onClick.
+
+Q14:
+ Non, il suffit de créer un petit composant Client et l’intégrer dans la page Server.
+
+Q15:
+ Le navigateur ne voit pas l’URL de l’API, ce qui protège les endpoints et améliore la sécurité.
